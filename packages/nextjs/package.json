@@ -67,10 +67,10 @@
   "devDependencies": {
     "@testing-library/react": "^16.3.3",
     "@types/react": "^19.3.3",
-    "next": "^16.4.6",
+    "next": "^16.5.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "tsdown": "^0.23.7",
+    "tsdown": "^0.23.8",
     "typescript": "^7"
   },
   "module": "./dist/index.js"
