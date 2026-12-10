@@ -54,12 +54,12 @@
     "@csrf-armor/core": "workspace:*"
   },
   "devDependencies": {
-    "@nuxt/kit": "^4.7.0",
-    "@nuxt/schema": "^4.7.0",
+    "@nuxt/kit": "^4.7.1",
+    "@nuxt/schema": "^4.7.1",
     "h3": "^2.0.8",
     "h3-v1": "npm:h3@^1.15.11",
-    "nuxt": "^4.7.0",
-    "tsdown": "^0.23.7",
+    "nuxt": "^4.7.1",
+    "tsdown": "^0.23.8",
     "typescript": "^7",
     "vitest": "^4.1.12"
   },
