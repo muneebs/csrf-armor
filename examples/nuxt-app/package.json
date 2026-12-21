@@ -11,7 +11,7 @@
   "dependencies": {
     "@csrf-armor/nuxt": "workspace:*",
     "nuxt": "^4.7.1",
-    "vue": "^3.5.47"
+    "vue": "^3.5.48"
   },
   "author": "Jordan Labrosse",
   "license": "MIT"
